@@ -1,0 +1,40 @@
+# ScrBossbar Ayarları
+# Eklentinin genel durumu
+global-status: true
+
+bossbar:
+  # BossBar'ın ekranda kalma süresi (saniye)
+  duration: 5
+
+  # BossBar stili: SOLID, SEGMENTED_6, SEGMENTED_10, SEGMENTED_12, SEGMENTED_20
+  style: SOLID
+  
+  # BossBar metin formatı
+  # Değişkenler:
+  # %target% -> Hedef oyuncunun adı
+  # %health% -> Hedefin canı (Ondalık ayarına göre formatlanır)
+  # %max_health% -> Hedefin maksimum canı
+  # %damage% -> Son verilen hasar
+  # Not: Absorption (Sarı Kalp) cana dahil edilmektedir.
+  # Renk kodları eklerseniz bossbar yazısı her zaman o renkte görünür.
+  # Eğer sadece Bossbar'ın kendi eşik rengini (yeşil, sarı, kırmızı) kullanmasını
+  # isterseniz, başında renk kodu olmadan bırakın.
+  format: "%target% %health%/%max_health%"
+  
+  # Can miktarları ondalıklı olarak mı gösterilsin?
+  # false olursa 12.64 yerine 13 gösterilir.
+  decimal-format: true
+
+# Can eşiklerine göre renkler
+# threshold -> Sınır değeri. Örneğin canı 15 veya daha fazlaysa 'high' rengini alır.
+# Desteklenen renkler: BLUE, GREEN, PINK, PURPLE, RED, WHITE, YELLOW
+colors:
+  high:
+    threshold: 15.0
+    color: GREEN
+  medium:
+    threshold: 5.0
+    color: YELLOW
+  low:
+    # 5.0'dan küçük olan her şey bu rengi alır
+    color: RED

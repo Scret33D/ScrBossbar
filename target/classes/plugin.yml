@@ -1,0 +1,21 @@
+name: ScrBossbar
+version: '1.0-SNAPSHOT'
+main: me.scrbossbar.ScrBossbarPlugin
+api-version: '1.20'
+author: Sercan, Scret3
+commands:
+  scrbossbar:
+    description: Oyuncular icin BossBar acma/kapatma komutu.
+    usage: /scrbossbar <ac|kapat|on|off|toggle|status>
+    aliases: [scrbar, scrutils]
+  adminscrbossbar:
+    description: Adminler icin config yenileme ve genel acma/kapatma komutu.
+    usage: /adminscrbossbar <reload|on|off|status>
+    aliases: [adminscrbar, adminscrutils]
+permissions:
+  scrbossbar.admin:
+    description: ScrBossbar eklentisini yonetme yetkisi.
+    default: op
+  scrutils.admin:
+    description: Eski ScrUtils kurulumlari icin geriye donuk admin yetkisi.
+    default: op

@@ -1,0 +1,7 @@
+me\scrbossbar\listeners\DamageListener.class
+me\scrbossbar\ScrBossbarPlugin.class
+me\scrbossbar\managers\BossBarManager$1.class
+me\scrbossbar\managers\BossBarManager$ActiveBossBarData.class
+me\scrbossbar\managers\BossBarManager.class
+me\scrbossbar\commands\ScrBossbarCommand.class
+me\scrbossbar\commands\AdminScrBossbarCommand.class
